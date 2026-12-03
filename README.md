@@ -1,18 +1,99 @@
-# 💫 About Me:
-# 👋 Hi, I'm Vijay Kumar!<br><br>### 💻 Frontend Developer | React.js | Next.js | JavaScript | TypeScript<br><br>🚀 Passionate Frontend Developer focused on building **modern, responsive, scalable, and high-performance web applications** with great user experiences.<br><br>I enjoy transforming ideas into interactive digital experiences using modern frontend technologies, reusable components, and clean coding practices.<br><br>---<br><br>🔗 LinkedIn: https://www.linkedin.com/in/vijay-kumargadm/ | 📧 Contact: vijaykumargadm@gmail.com<br><br>## 🛠️ Tech Stack & Skills<br><br>### 💻 Frontend Development<br>- JavaScript (ES6+)<br>- TypeScript<br>- React.js<br>- Next.js<br>- HTML5 & CSS3<br>- Material UI (MUI)<br>- Responsive Web Design<br><br>### ⚡ State Management & Libraries<br>- Redux<br>- Redux Toolkit<br>- React Context API<br>- Refine Framework<br><br>### 🔗 API Integration & Authentication<br>- REST API Integration<br>- Axios & Fetch API<br>- JSON<br>- Microsoft Authentication Library (MSAL)<br>- Azure AD Authentication<br><br>### 🧰 Tools & Platforms<br>- Git & GitHub<br>- Visual Studio Code<br>- Postman<br>- Azure DevOps<br>- Strapi CMS<br>- npm & Webpack<br><br>### 🧠 Core Concepts<br>- Component-Based Architecture<br>- Reusable Components<br>- State Management<br>- Performance Optimization<br>- Authentication & Authorization<br>- RBAC / ABAC<br>- API Integration<br>- Cross-Browser Compatibility<br><br>---<br><br>## 🚀 What I Do<br><br>- Build responsive and user-friendly web applications.<br>- Develop scalable frontend architectures using React.js and Next.js.<br>- Create reusable components and maintainable code structures.<br>- Integrate REST APIs and manage application data efficiently.<br>- Implement authentication and authorization using Microsoft MSAL.<br>- Manage application state using Redux and Context API.<br>- Optimize application performance and improve user experience.<br>- Collaborate with teams to deliver quality software solutions.<br><br>---<br><br>## 🌱 Currently Exploring<br><br>- Advanced React.js and Next.js concepts.<br>- Frontend performance optimization.<br>- Modern JavaScript and TypeScript patterns.<br>- Scalable application architecture.<br>- Advanced state management techniques.<br>- Modern frontend development practices.<br><br>---<br><br>## 👯 Open to Collaborate On<br><br>- React.js and Next.js projects.<br>- Open-source frontend development.<br>- Modern web application development.<br>- UI/UX improvements and reusable component libraries.<br><br>---<br><br>## 💬 Ask Me About<br><br>- React.js & Next.js<br>- JavaScript & TypeScript<br>- Redux & State Management<br>- REST API Integration<br>- HTML, CSS & Material UI<br>- Authentication using Microsoft MSAL<br>- Frontend Architecture & Optimization<br><br>---<br><br>## ⚡ A Little More About Me<br><br>- 💡 I love exploring new technologies and solving real-world problems.<br>- 🌍 Passionate about travelling and exploring new places.<br>- 📸 Love capturing beautiful moments and nature views.<br>- 🚀 Always curious to learn, build, and grow as a developer.<br><br>---<br><br>## 🤝 Let's Connect!<br><br>I'm always open to connecting with developers, sharing knowledge, and exploring exciting opportunities.<br><br>**Thanks for visiting my profile! Happy Coding!** 🚀<br><br>⭐ *If you find my work interesting, feel free to explore my repositories and connect with me.*
+# Hi, I'm Vijay Kumar 👋
 
+**Frontend Developer** · React.js · Next.js · JavaScript · TypeScript
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/vijay-kumargadm/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vijaykumargadm@gmail.com) 
+I build **modern, responsive, scalable, and high-performance web applications** with a focus on great user experience. I enjoy turning ideas into interactive digital products using reusable components and clean code.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=vijaykumargadm&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=vijaykumargadm&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=vijaykumargadm&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+🔗 [LinkedIn](https://www.linkedin.com/in/vijay-kumargadm/) · 📧 [vijaykumargadm@gmail.com](mailto:vijaykumargadm@gmail.com)
 
 ---
-[![](https://komarev.com/ghpvc/?username=vijaykumargadm&icon=0&color=0)](https://visitcount.itsvg.in)
+
+### 🛠️ Tech Stack & Skills
+
+**Frontend:** JavaScript (ES6+), TypeScript, React.js, Next.js, HTML5 & CSS3, Material UI (MUI), Responsive Web Design
+
+**State Management:** Redux, Redux Toolkit, React Context API, Refine Framework
+
+**API & Authentication:** REST API Integration, Axios, Fetch API, JSON, Microsoft Authentication Library (MSAL), Azure AD
+
+**Tools & Platforms:** Git & GitHub, VS Code, Postman, Azure DevOps, Strapi CMS, npm, Webpack
+
+**Core Concepts:** Component-Based Architecture, Reusable Components, State Management, Performance Optimization, Authentication & Authorization, RBAC / ABAC, API Integration, Cross-Browser Compatibility
+
+---
+
+### 🚀 What I Do
+
+- Build responsive, user-friendly web applications
+- Develop scalable frontend architectures with React.js and Next.js
+- Create reusable components and maintainable code structures
+- Integrate REST APIs and manage application data efficiently
+- Implement authentication and authorization using Microsoft MSAL
+- Manage application state with Redux and Context API
+- Optimize performance and improve user experience
+
+---
+
+### 🌱 Currently Exploring
+
+- Advanced React.js and Next.js concepts
+- Frontend performance optimization
+- Modern JavaScript and TypeScript patterns
+- Scalable application architecture
+
+---
+
+### 🤝 Open to Collaborate On
+
+- React.js and Next.js projects
+- Open-source frontend development
+- UI/UX improvements and reusable component libraries
+
+---
+
+### 💬 Ask Me About
+
+React.js & Next.js · JavaScript & TypeScript · Redux & State Management · REST API Integration · HTML, CSS & Material UI · Microsoft MSAL Authentication · Frontend Architecture & Optimization
+
+---
+
+### ⚡ A Little More About Me
+
+- 💡 I love exploring new technologies and solving real-world problems
+- 🌍 Passionate about travelling and exploring new places
+- 📸 I love capturing beautiful moments and nature views
+- 🚀 Always curious to learn, build, and grow as a developer
+
+---
+
+**Thanks for visiting my profile. Happy Coding!** 🚀
+
+⭐ *If you find my work interesting, feel free to explore my repositories and connect with me.*
+
+---
+
+## 🌐 Socials
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vijay-kumargadm/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vijaykumargadm@gmail.com)
+
+## 💻 Tech Stack
+
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%233178C6.svg?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=flat-square&logo=redux&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=flat-square&logo=mui&logoColor=white) ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=flat-square&logo=react%20query&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=flat-square&logo=reacthookform&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat-square&logo=Flutter&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=flat-square&logo=vuedotjs&logoColor=%234FC08D) ![JWT](https://img.shields.io/badge/JWT-black?style=flat-square&logo=JSON%20web%20tokens) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=flat-square&logo=webpack&logoColor=black) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=flat-square&logo=yarn&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=flat-square&logo=gitlab&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=flat-square&logo=jest&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=flat-square&logo=jira&logoColor=white)
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=vijaykumargadm&theme=dark&hide_border=false&include_all_commits=true&count_private=false" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=vijaykumargadm&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=vijaykumargadm&theme=dark&hide_border=false" alt="GitHub Streak" />
+</p>
+
+---
+
+<p align="center">
+  <a href="https://visitcount.itsvg.in"><img src="https://komarev.com/ghpvc/?username=vijaykumargadm&icon=0&color=0" alt="Profile views" /></a>
+</p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
